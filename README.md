@@ -21,19 +21,6 @@ Manual mod management often leads to version conflicts, missing dependencies, an
 
 ---
 
-## System Requirements
-
-### PCVR Environment
-* Windows 10 or Windows 11 (64-bit)
-* A licensed installation of *Gorilla Tag* via Steam or the Meta Quest PC application
-
-### Standalone Environment
-* Meta Quest headset with Developer Mode enabled
-* USB-C data cable or an active wireless ADB connection
-* A Windows host machine running the Methods client
-
----
-
 ## Installation
 
 1. Navigate to the [Releases](https://github.com/Methods-UI/releases) page and download the latest stable build.
